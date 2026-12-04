@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="70" viewBox="0 0 760 70">
+<clipPath id="c0"><rect x="0" y="0" height="70" width="760"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.3167;0.3333333333333333;1" values="760;760;0;0"/></rect></clipPath>
+<text x="2" y="44" clip-path="url(#c0)" font-family="SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="25" fill="#333333">Design first, then clean, fast code.</text>
+<clipPath id="c1"><rect x="0" y="0" height="70" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.3333333333333333;0.45;0.65;0.6666666666666666;1" values="0;0;760;760;0;0"/></rect></clipPath>
+<text x="2" y="44" clip-path="url(#c1)" font-family="SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="25" fill="#333333">From idea to launch, step by step.</text>
+<clipPath id="c2"><rect x="0" y="0" height="70" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.6666666666666666;0.7833;0.9833;1" values="0;0;760;760;0"/></rect></clipPath>
+<text x="2" y="44" clip-path="url(#c2)" font-family="SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="25" fill="#333333">Arabic-first interfaces, RTL from day one.</text>
+</svg>
