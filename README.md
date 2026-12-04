@@ -12,4 +12,4 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/7-analytics-activity-v5.svg?v=6" width="100%" alt="" /></div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/8-languages-connect-v5.svg?v=6" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/2-8-languages-connect-v6.svg?v=7" width="100%" alt="" /></div>
