@@ -84,14 +84,8 @@ GPA: 3.03 / 4.00</p>
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=sanyakhmd5-arch&show_icons=true&hide_title=false&rank_icon=github&bg_color=0D1117&border_color=30363D&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&include_all_commits=false" width="440" align="top" alt="Marwan Alzawky GitHub stats" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sanyakhmd5-arch&layout=donut&langs_count=6&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" width="380" align="top" alt="Most used languages" />
-</div>
-
-## 🔥 Contribution Activity
-
-<div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sanyakhmd5-arch&theme=github_dark" width="100%" alt="Contribution activity over the last year" />
+<img src="https://github-stats-extended.vercel.app/api?username=sanyakhmd5-arch&show_icons=true&hide_title=false&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&include_all_commits=false" width="436" align="top" alt="Marwan Alzawky GitHub stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sanyakhmd5-arch&layout=donut&langs_count=6&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" width="350" align="top" alt="Most used languages" />
 </div>
 
 <div align="center"><sub>Cairo, Egypt · Arabic and English · <a href="https://github.com/sanyakhmd5-arch?tab=repositories">All repositories</a></sub></div>
