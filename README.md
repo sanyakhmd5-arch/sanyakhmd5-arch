@@ -13,17 +13,27 @@
 
 <table>
 <tr>
-<td valign="top">
+<td width="390" valign="top">
 <h3>👤&nbsp; About Me</h3>
 <p>I'm a full-stack web developer in Cairo. I build websites and digital products, Arabic-first: RTL layouts and bilingual interfaces from day one. I plan the design and the flow first, then write clean, fast code and test it with Vitest.</p>
-<p>📍 Cairo, Egypt &nbsp;·&nbsp; 💼 Building websites and digital products at Techverse Hub.</p>
+<p>📍 Cairo, Egypt<br/>
+💼 Building websites and digital products at Techverse Hub.</p>
+</td>
+<td width="20" align="center">&nbsp;</td>
+<td width="400" valign="top">
+<h3>🎓&nbsp; Education</h3>
+<p><b>October Higher Institute for Engineering &amp; Technology</b><br/>
+<sub>معهد أكتوبر العالي للهندسة والتكنولوجيا</sub></p>
+<p>Bachelor of Business Administration (BBA), Business Information Systems (BIS)<br/>
+Class of 2025<br/>
+GPA: 3.03 / 4.00</p>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="280" valign="top">
+<td width="300" valign="top">
 <h3>🎯&nbsp; My Focus</h3>
 <p>☑&nbsp; Building modern web applications<br/>
 ☑&nbsp; Improving full-stack skills<br/>
@@ -31,7 +41,7 @@
 ☐&nbsp; Shipping personal projects</p>
 </td>
 <td width="20" align="center">&nbsp;</td>
-<td width="500" valign="top">
+<td width="560" valign="top">
 <h3>⚡&nbsp; Tech Stack</h3>
 <p>
 <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/React%20Router-161B22?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/shadcn%2Fui-161B22?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Radix%20UI-161B22?style=for-the-badge&logo=radixui&logoColor=white" alt="Radix UI" /> <img src="https://img.shields.io/badge/Framer%20Motion-161B22?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/GSAP-161B22?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" /> <img src="https://img.shields.io/badge/Swiper-161B22?style=for-the-badge&logo=swiper&logoColor=white" alt="Swiper" /> <img src="https://img.shields.io/badge/Supabase-161B22?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/Prisma-161B22?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/TanStack%20Query-161B22?style=for-the-badge&logo=tanstack&logoColor=white" alt="TanStack Query" /> <img src="https://img.shields.io/badge/Axios-161B22?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" /> <img src="https://img.shields.io/badge/React%20Hook%20Form-161B22?style=for-the-badge&logo=reacthookform&logoColor=white" alt="React Hook Form" /> <img src="https://img.shields.io/badge/Zod-161B22?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" /> <img src="https://img.shields.io/badge/i18next-161B22?style=for-the-badge&logo=i18next&logoColor=white" alt="i18next" /> <img src="https://img.shields.io/badge/Vitest-161B22?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" /> <img src="https://img.shields.io/badge/Testing%20Library-161B22?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Testing Library" /> <img src="https://img.shields.io/badge/ESLint-161B22?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
@@ -46,19 +56,19 @@
 <h3>🚀&nbsp; Featured Projects</h3>
 <table>
 <tr>
-<td width="266" valign="top">
+<td width="300" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/top-test">top-test</a></b><br/>
 <sub>Full-stack web app with auth and bilingual routing.</sub><br/>
 <code>Next.js</code> <code>TypeScript</code> <code>Prisma</code>
 <br/><img src="https://img.shields.io/github/stars/sanyakhmd5-arch/top-test?style=flat-square&labelColor=161B22&color=1F6FEB&logo=github&logoColor=white" alt="Stars" /> <img src="https://img.shields.io/github/forks/sanyakhmd5-arch/top-test?style=flat-square&labelColor=161B22&color=30363D&logo=github&logoColor=white" alt="Forks" />
 </td>
-<td width="266" valign="top">
+<td width="300" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/Nagham-Arts">Nagham-Arts</a></b><br/>
 <sub>Nagham Arts website, built in React and Vite.</sub><br/>
 <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
 <br/><img src="https://img.shields.io/github/stars/sanyakhmd5-arch/Nagham-Arts?style=flat-square&labelColor=161B22&color=1F6FEB&logo=github&logoColor=white" alt="Stars" /> <img src="https://img.shields.io/github/forks/sanyakhmd5-arch/Nagham-Arts?style=flat-square&labelColor=161B22&color=30363D&logo=github&logoColor=white" alt="Forks" />
 </td>
-<td width="266" valign="top">
+<td width="300" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/nagham-nrts">nagham-nrts</a></b><br/>
 <sub>The same Nagham Arts site, server-rendered in PHP.</sub><br/>
 <code>PHP</code>
