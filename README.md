@@ -1,53 +1,88 @@
 <div align="center">
 
-<img src="./10-header.png" alt="Marwan Alzawky | مروان الزوكي" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,50:1B2A6B,100:6D28D9&height=190&text=MARWAN%20ALZAWKY&fontSize=50&fontColor=FFFFFF&desc=FULL%20STACK%20WEB%20DEVELOPER&descAlignY=66&descSize=18&fontAlignY=40" width="100%" alt="Marwan Alzawky — Full Stack Web Developer" />
 
-<img src="./15-typing.svg" alt="From idea to launch, step by step. Design first, then clean, fast code. Arabic-first interfaces, RTL from day one." width="520" />
+<p><b>From idea to launch, step by step.</b><br/>
+<sub>أبني مواقع ومنتجات رقمية</sub></p>
 
-**أبني مواقع ومنتجات رقمية**
+<img src="https://img.shields.io/badge/Web%20Development-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Im0xNiAxOCA2LTYtNi02TTggNmwtNiA2IDYgNiIvPjwvc3ZnPg%3D%3D&logoColor=58A6FF&labelColor=161B22" alt="Web Development" /> <img src="https://img.shields.io/badge/Full%20Stack-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Im0xMi44MyAyLjE4YTIgMiAwIDAgMC0xLjY2IDBMMi42IDYuMDhhMSAxIDAgMCAwIDAgMS44M2w4LjU4IDMuOTFhMiAyIDAgMCAwIDEuNjYgMGw4LjU4LTMuOWExIDEgMCAwIDAgMC0xLjgzWiIvPjxwYXRoIGQ9Im02LjA4IDEwLjM3LTMuNSAxLjZhMSAxIDAgMCAwIDAgMS44M2w4LjYgMy45MWEyIDIgMCAwIDAgMS42NiAwbDguNi0zLjlhMSAxIDAgMCAwIDAtMS44M2wtMy41LTEuNTkiLz48L3N2Zz4%3D&logoColor=58A6FF&labelColor=161B22" alt="Full Stack" /> <img src="https://img.shields.io/badge/Problem%20Solving-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xOS40MzkgNy44NWMtLjA0OS4zMjIuMDU5LjY0OC4yODkuODc4bDEuNTY4IDEuNTY4Yy40Ny40Ny43MDYgMS4wODcuNzA2IDEuNzA0cy0uMjM1IDEuMjMzLS43MDYgMS43MDRsLTEuNjExIDEuNjExYS45OC45OCAwIDAgMS0uODM3LjI3NmMtLjQ3LS4wNy0uODAyLS40OC0uOTY4LS45MjVhMi41MDEgMi41MDEgMCAxIDAtMy4yMTQgMy4yMTRjLjQ0Ni4xNjYuODU1LjQ5Ny45MjUuOTY4YS45NzkuOTc5IDAgMCAxLS4yNzYuODM3bC0xLjYxIDEuNjFhMi40MDQgMi40MDQgMCAwIDEtMS43MDUuNzA3IDIuNDAyIDIuNDAyIDAgMCAxLTEuNzA0LS43MDZsLTEuNTY4LTEuNTY4YTEuMDI2IDEuMDI2IDAgMCAwLS44NzctLjI5Yy0uNDkzLjA3NC0uODQuNTA0LTEuMDIuOTY4YTIuNSAyLjUgMCAxIDEtMy4yMzctMy4yMzdjLjQ2NC0uMTguODk0LS41MjcuOTY3LTEuMDJhMS4wMjYgMS4wMjYgMCAwIDAtLjI4OS0uODc3bC0xLjU2OC0xLjU2OEEyLjQwMiAyLjQwMiAwIDAgMSAxLjk5OCAxMmMwLS42MTcuMjM2LTEuMjM0LjcwNi0xLjcwNEw0LjIzIDguNzdjLjI0LS4yNC41ODEtLjM1My45MTctLjMwMy41MTUuMDc3Ljg3Ny41MjggMS4wNzMgMS4wMWEyLjUgMi41IDAgMSAwIDMuMjU5LTMuMjU5Yy0uNDgyLS4xOTYtLjkzMy0uNTU4LTEuMDEtMS4wNzMtLjA1LS4zMzYuMDYyLS42NzYuMzAzLS45MTdsMS41MjUtMS41MjVBMi40MDIgMi40MDIgMCAwIDEgMTIgMS45OThjLjYxNyAwIDEuMjM0LjIzNiAxLjcwNC43MDZsMS41NjggMS41NjhjLjIzLjIzLjU1Ni4zMzguODc3LjI5LjQ5My0uMDc0Ljg0LS41MDQgMS4wMi0uOTY4YTIuNSAyLjUgMCAxIDEgMy4yMzcgMy4yMzdjLS40NjQuMTgtLjg5NC41MjctLjk2NyAxLjAyWiIvPjwvc3ZnPg%3D%3D&logoColor=58A6FF&labelColor=161B22" alt="Problem Solving" /> <img src="https://img.shields.io/badge/Always%20Learning-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yMS40MiAxMC45MjJhMSAxIDAgMCAwLS4wMTktMS44MzhMMTIuODMgNS4xOGEyIDIgMCAwIDAtMS42NiAwTDIuNiA5LjA4YTEgMSAwIDAgMCAwIDEuODMybDguNTcgMy45MDhhMiAyIDAgMCAwIDEuNjYgMHoiLz48cGF0aCBkPSJNMjIgMTB2NiIvPjxwYXRoIGQ9Ik02IDEyLjVWMTZhNiAzIDAgMCAwIDEyIDB2LTMuNSIvPjwvc3ZnPg%3D%3D&logoColor=58A6FF&labelColor=161B22" alt="Always Learning" />
 
-**I build websites and digital products.**
-
-<img src="./11-badges.png" alt="Websites · Cairo, Egypt · Arabic · English" width="520" />
-
-<img src="./16-divider.svg" width="600" alt="" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&height=42&lines=%3E+Building+modern+digital+experiences...;%3E+Arabic-first+interfaces%2C+RTL+from+day+one;%3E+React+%C2%B7+Next.js+%C2%B7+TypeScript" alt="Building modern digital experiences, Arabic-first interfaces, React · Next.js · TypeScript" />
 
 </div>
 
-<img src="./12-about.png" alt="About me" width="100%" />
+<table>
+<tr>
+<td width="356" valign="top">
+<h3>👋&nbsp; About Me</h3>
+<p>I'm a full-stack web developer in Cairo. I build websites and digital products, Arabic-first: RTL layouts and bilingual interfaces from day one.</p>
+<p>I plan the design and the flow first, then write clean, fast code and test it with Vitest.</p>
+<p>📍 Cairo, Egypt<br/>
+💼 Building websites and digital products at Techverse Hub.</p>
+</td>
+<td width="20" align="center">&nbsp;</td>
+<td width="500" valign="top">
+<h3>⚡&nbsp; Tech Stack</h3>
+<p>
+<img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/React%20Router-161B22?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/shadcn%2Fui-161B22?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Radix%20UI-161B22?style=for-the-badge&logo=radixui&logoColor=white" alt="Radix UI" /> <img src="https://img.shields.io/badge/Framer%20Motion-161B22?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/GSAP-161B22?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" /> <img src="https://img.shields.io/badge/Swiper-161B22?style=for-the-badge&logo=swiper&logoColor=white" alt="Swiper" /> <img src="https://img.shields.io/badge/Supabase-161B22?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/Prisma-161B22?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/TanStack%20Query-161B22?style=for-the-badge&logo=tanstack&logoColor=white" alt="TanStack Query" /> <img src="https://img.shields.io/badge/Axios-161B22?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" /> <img src="https://img.shields.io/badge/React%20Hook%20Form-161B22?style=for-the-badge&logo=reacthookform&logoColor=white" alt="React Hook Form" /> <img src="https://img.shields.io/badge/Zod-161B22?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" /> <img src="https://img.shields.io/badge/i18next-161B22?style=for-the-badge&logo=i18next&logoColor=white" alt="i18next" /> <img src="https://img.shields.io/badge/Vitest-161B22?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" /> <img src="https://img.shields.io/badge/Testing%20Library-161B22?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Testing Library" /> <img src="https://img.shields.io/badge/ESLint-161B22?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+</p>
+</td>
+</tr>
+</table>
 
-<div align="center"><img src="./16-divider.svg" width="600" alt="" /></div>
+<table>
+<tr>
+<td width="280" valign="top">
+<h3>🎯&nbsp; Currently Focused On</h3>
+<p>☑&nbsp; Building modern web applications<br/>
+☑&nbsp; Improving full-stack engineering skills<br/>
+☑&nbsp; Learning advanced technologies<br/>
+☐&nbsp; Shipping personal and client projects</p>
+</td>
+<td width="20" align="center">&nbsp;</td>
+<td width="576" valign="top">
+<h3>🚀&nbsp; Featured Projects</h3>
+<table>
+<tr>
+<td width="282" valign="top">
+<b><a href="https://github.com/sanyakhmd5-arch/top-test">top-test</a></b><br/>
+<sub>Full-stack web app with auth, bilingual routing and animated UI.</sub><br/>
+<code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>GSAP</code>
+</td>
+<td width="282" valign="top">
+<b><a href="https://github.com/sanyakhmd5-arch/Nagham-Arts">Nagham-Arts</a></b><br/>
+<sub>Nagham Arts website: React front end with motion and a component system.</sub><br/>
+<code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>shadcn/ui</code>
+</td>
+</tr>
+<tr>
+<td width="282" valign="top">
+<b><a href="https://github.com/sanyakhmd5-arch/nagham-nrts">nagham-nrts</a></b><br/>
+<sub>Nagham Arts site in PHP: the server-rendered version of the same project.</sub><br/>
+<code>PHP</code>
+</td>
+<td width="282" valign="top">
+<b><a href="https://github.com/sanyakhmd5-arch/Moaz-Al-Jaradi-Design-Portfolio">Moaz-Al-Jaradi-Design-Portfolio</a></b><br/>
+<sub>Design portfolio site, hand-built in HTML.</sub><br/>
+<code>HTML</code>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
 
-## How I work
+## 📊 GitHub Analytics
 
-- **Design first.** I plan the look and the flow, then write the code.
-- **Clean, fast code.** TypeScript, React and Next.js, tested with Vitest.
-- **Arabic-first.** RTL layouts and bilingual interfaces from day one.
+<div align="center">
+<img src="https://github-stats-extended.vercel.app/api?username=sanyakhmd5-arch&show_icons=true&hide_title=false&rank_icon=github&bg_color=0D1117&border_color=30363D&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&include_all_commits=false" width="440" alt="Marwan Alzawky GitHub stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sanyakhmd5-arch&layout=donut&langs_count=6&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" width="380" alt="Most used languages" />
+</div>
 
-<div align="center"><img src="./16-divider.svg" width="600" alt="" /></div>
+## 🔥 Contribution Activity
 
-## Stack
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sanyakhmd5-arch&theme=github_dark" width="100%" alt="Contribution activity over the last year" />
+</div>
 
-<img src="./13-stack.png" alt="Technologies used across my repositories" width="100%" />
-
-<img src="./14-lang.png" alt="Repositories by language" width="100%" />
-
-<div align="center"><img src="./16-divider.svg" width="600" alt="" /></div>
-
-## Selected work
-
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [Nagham-Arts](https://github.com/sanyakhmd5-arch/Nagham-Arts) | Nagham Arts website | React, Vite, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion |
-| [Nagham](https://github.com/sanyakhmd5-arch/Nagham) | Nagham Arts site, extended version | React, Vite, TypeScript, Tailwind CSS, Axios, Swiper, Vitest |
-| [top-test](https://github.com/sanyakhmd5-arch/top-test) | Full-stack web app | Next.js, TypeScript, Prisma, NextAuth, next-intl, Zustand, GSAP |
-| [Moaz-Al-Jaradi-Design-Portfolio](https://github.com/sanyakhmd5-arch/Moaz-Al-Jaradi-Design-Portfolio) | Design portfolio site | HTML |
-| [nagham-nrts](https://github.com/sanyakhmd5-arch/nagham-nrts) | Nagham Arts, PHP version | PHP |
-
-<div align="center"><img src="./16-divider.svg" width="600" alt="" /></div>
-
-## Elsewhere
-
-I also work at **[Techverse Hub](https://u134pa4de7w1-d.space-z.ai/ar)**, a studio for websites and digital products.
-
-<div align="center"><sub>Cairo · Arabic · English</sub></div>
+<div align="center"><sub>Cairo, Egypt · Arabic and English · <a href="https://github.com/sanyakhmd5-arch?tab=repositories">All repositories</a></sub></div>
