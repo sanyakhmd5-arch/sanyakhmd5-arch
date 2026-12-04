@@ -13,12 +13,22 @@
 
 <table>
 <tr>
-<td width="356" valign="top">
-<h3>👋&nbsp; About Me</h3>
-<p>I'm a full-stack web developer in Cairo. I build websites and digital products, Arabic-first: RTL layouts and bilingual interfaces from day one.</p>
-<p>I plan the design and the flow first, then write clean, fast code and test it with Vitest.</p>
-<p>📍 Cairo, Egypt<br/>
-💼 Building websites and digital products at Techverse Hub.</p>
+<td valign="top">
+<h3>👤&nbsp; About Me</h3>
+<p>I'm a full-stack web developer in Cairo. I build websites and digital products, Arabic-first: RTL layouts and bilingual interfaces from day one. I plan the design and the flow first, then write clean, fast code and test it with Vitest.</p>
+<p>📍 Cairo, Egypt &nbsp;·&nbsp; 💼 Building websites and digital products at Techverse Hub.</p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="280" valign="top">
+<h3>🎯&nbsp; My Focus</h3>
+<p>☑&nbsp; Building modern web applications<br/>
+☑&nbsp; Improving full-stack skills<br/>
+☑&nbsp; Learning advanced technologies<br/>
+☐&nbsp; Shipping personal projects</p>
 </td>
 <td width="20" align="center">&nbsp;</td>
 <td width="500" valign="top">
@@ -32,42 +42,31 @@
 
 <table>
 <tr>
-<td width="280" valign="top">
-<h3>🎯&nbsp; Currently Focused On</h3>
-<p>☑&nbsp; Building modern web applications<br/>
-☑&nbsp; Improving full-stack skills<br/>
-☑&nbsp; Learning advanced technologies<br/>
-☐&nbsp; Shipping personal projects</p>
-</td>
-<td width="20" align="center">&nbsp;</td>
-<td width="576" valign="top">
+<td valign="top">
 <h3>🚀&nbsp; Featured Projects</h3>
 <table>
 <tr>
-<td width="270" valign="top">
+<td width="266" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/top-test">top-test</a></b><br/>
-<sub>Full-stack web app with auth, bilingual routing and animated UI.</sub><br/>
-<code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>GSAP</code>
+<sub>Full-stack web app with auth and bilingual routing.</sub><br/>
+<code>Next.js</code> <code>TypeScript</code> <code>Prisma</code>
+<br/><img src="https://img.shields.io/github/stars/sanyakhmd5-arch/top-test?style=flat-square&labelColor=161B22&color=1F6FEB&logo=github&logoColor=white" alt="Stars" /> <img src="https://img.shields.io/github/forks/sanyakhmd5-arch/top-test?style=flat-square&labelColor=161B22&color=30363D&logo=github&logoColor=white" alt="Forks" />
 </td>
-<td width="270" valign="top">
+<td width="266" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/Nagham-Arts">Nagham-Arts</a></b><br/>
-<sub>Nagham Arts website: React front end with motion and a component system.</sub><br/>
-<code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>shadcn/ui</code>
+<sub>Nagham Arts website, built in React and Vite.</sub><br/>
+<code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
+<br/><img src="https://img.shields.io/github/stars/sanyakhmd5-arch/Nagham-Arts?style=flat-square&labelColor=161B22&color=1F6FEB&logo=github&logoColor=white" alt="Stars" /> <img src="https://img.shields.io/github/forks/sanyakhmd5-arch/Nagham-Arts?style=flat-square&labelColor=161B22&color=30363D&logo=github&logoColor=white" alt="Forks" />
 </td>
-</tr>
-<tr>
-<td width="270" valign="top">
+<td width="266" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/nagham-nrts">nagham-nrts</a></b><br/>
-<sub>Nagham Arts site in PHP: the server-rendered version of the same project.</sub><br/>
+<sub>The same Nagham Arts site, server-rendered in PHP.</sub><br/>
 <code>PHP</code>
-</td>
-<td width="270" valign="top">
-<b><a href="https://github.com/sanyakhmd5-arch/Moaz-Al-Jaradi-Design-Portfolio">Moaz-Al-Jaradi-Design-Portfolio</a></b><br/>
-<sub>Design portfolio site, hand-built in HTML.</sub><br/>
-<code>HTML</code>
+<br/><img src="https://img.shields.io/github/stars/sanyakhmd5-arch/nagham-nrts?style=flat-square&labelColor=161B22&color=1F6FEB&logo=github&logoColor=white" alt="Stars" /> <img src="https://img.shields.io/github/forks/sanyakhmd5-arch/nagham-nrts?style=flat-square&labelColor=161B22&color=30363D&logo=github&logoColor=white" alt="Forks" />
 </td>
 </tr>
 </table>
+<p><sub>Also on GitHub: <a href="https://github.com/sanyakhmd5-arch/Moaz-Al-Jaradi-Design-Portfolio">Moaz-Al-Jaradi-Design-Portfolio</a>, a design portfolio built in HTML.</sub></p>
 </td>
 </tr>
 </table>
