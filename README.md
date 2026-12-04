@@ -13,14 +13,14 @@
 
 <table>
 <tr>
-<td width="330" valign="top">
+<td width="292" valign="top">
 <h3>👤&nbsp; About Me</h3>
 <p>I'm a full-stack web developer in Cairo. I build websites and digital products, Arabic-first: RTL layouts and bilingual interfaces from day one. I plan the design and the flow first, then write clean, fast code and test it with Vitest.</p>
 <p>📍 Cairo, Egypt<br/>
 💼 Building websites and digital products at Techverse Hub.</p>
 </td>
 <td width="14" align="center">&nbsp;</td>
-<td width="306" valign="top">
+<td width="322" valign="top">
 <h3>🎓&nbsp; Education</h3>
 <p><img src="https://github.com/user-attachments/assets/9f30d18a-1ad3-4828-93b0-451c1eae52ef" width="170" alt="October Higher Institute for Engineering &amp; Technology" /></p>
 <p><b>October Higher Institute for Engineering &amp; Technology</b><br/>
@@ -30,7 +30,7 @@ Class of 2025<br/>
 GPA: 3.03 / 4.00</p>
 </td>
 <td width="14" align="center">&nbsp;</td>
-<td width="168" valign="top">
+<td width="190" valign="top">
 <h3>📚&nbsp; Studies &amp; Training</h3>
 <p><b>CCNA</b> &middot; Networking &amp; IT<br/>
 <sub>Course</sub></p>
