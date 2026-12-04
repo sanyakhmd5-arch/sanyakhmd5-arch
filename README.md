@@ -11,11 +11,11 @@
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/4-education.svg" width="846" alt="Education: October Higher Institute for Engineering and Technology, BBA Business Information Systems, Class of 2025, GPA 3.03" />
+<img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/4-education.svg?v=2" width="846" alt="Education: October Higher Institute for Engineering and Technology, BBA Business Information Systems, Class of 2025, GPA 3.03" />
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/5-studies.svg" width="846" alt="Studies and Training: CCNA, Networking and IT, course" />
+<img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/5-studies.svg?v=2" width="846" alt="Studies and Training: CCNA, Networking and IT, course" />
 </div>
 
 <div align="center">
@@ -23,7 +23,7 @@
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/7-projects.svg" width="846" alt="Featured Projects: top-test, Nagham-Arts, nagham-nrts" />
+<img src="https://raw.githubusercontent.com/sanyakhmd5-arch/sanyakhmd5-arch/main/cards/7-projects.svg?v=2" width="846" alt="Featured Projects: top-test, Nagham-Arts, nagham-nrts" />
 </div>
 
 <div align="center">
