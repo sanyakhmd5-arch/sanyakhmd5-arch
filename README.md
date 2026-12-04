@@ -13,14 +13,14 @@
 
 <table>
 <tr>
-<td width="390" valign="top">
+<td width="402" valign="top">
 <h3>👤&nbsp; About Me</h3>
 <p>I'm a full-stack web developer in Cairo. I build websites and digital products, Arabic-first: RTL layouts and bilingual interfaces from day one. I plan the design and the flow first, then write clean, fast code and test it with Vitest.</p>
 <p>📍 Cairo, Egypt<br/>
 💼 Building websites and digital products at Techverse Hub.</p>
 </td>
 <td width="20" align="center">&nbsp;</td>
-<td width="400" valign="top">
+<td width="412" valign="top">
 <h3>🎓&nbsp; Education</h3>
 <p><b>October Higher Institute for Engineering &amp; Technology</b><br/>
 <sub>معهد أكتوبر العالي للهندسة والتكنولوجيا</sub></p>
@@ -56,19 +56,19 @@ GPA: 3.03 / 4.00</p>
 <h3>🚀&nbsp; Featured Projects</h3>
 <table>
 <tr>
-<td width="300" valign="top">
+<td width="272" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/top-test">top-test</a></b><br/>
 <sub>Full-stack web app with auth and bilingual routing.</sub><br/>
 <code>Next.js</code> <code>TypeScript</code> <code>Prisma</code>
 <br/><img src="https://img.shields.io/github/stars/sanyakhmd5-arch/top-test?style=flat-square&labelColor=161B22&color=1F6FEB&logo=github&logoColor=white" alt="Stars" /> <img src="https://img.shields.io/github/forks/sanyakhmd5-arch/top-test?style=flat-square&labelColor=161B22&color=30363D&logo=github&logoColor=white" alt="Forks" />
 </td>
-<td width="300" valign="top">
+<td width="272" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/Nagham-Arts">Nagham-Arts</a></b><br/>
 <sub>Nagham Arts website, built in React and Vite.</sub><br/>
 <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
 <br/><img src="https://img.shields.io/github/stars/sanyakhmd5-arch/Nagham-Arts?style=flat-square&labelColor=161B22&color=1F6FEB&logo=github&logoColor=white" alt="Stars" /> <img src="https://img.shields.io/github/forks/sanyakhmd5-arch/Nagham-Arts?style=flat-square&labelColor=161B22&color=30363D&logo=github&logoColor=white" alt="Forks" />
 </td>
-<td width="300" valign="top">
+<td width="272" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/nagham-nrts">nagham-nrts</a></b><br/>
 <sub>The same Nagham Arts site, server-rendered in PHP.</sub><br/>
 <code>PHP</code>
