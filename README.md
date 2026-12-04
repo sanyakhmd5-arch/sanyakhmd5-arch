@@ -44,24 +44,24 @@
 <h3>🚀&nbsp; Featured Projects</h3>
 <table>
 <tr>
-<td width="250" valign="top">
+<td width="270" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/top-test">top-test</a></b><br/>
 <sub>Full-stack web app with auth, bilingual routing and animated UI.</sub><br/>
 <code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>GSAP</code>
 </td>
-<td width="250" valign="top">
+<td width="270" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/Nagham-Arts">Nagham-Arts</a></b><br/>
 <sub>Nagham Arts website: React front end with motion and a component system.</sub><br/>
 <code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>shadcn/ui</code>
 </td>
 </tr>
 <tr>
-<td width="250" valign="top">
+<td width="270" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/nagham-nrts">nagham-nrts</a></b><br/>
 <sub>Nagham Arts site in PHP: the server-rendered version of the same project.</sub><br/>
 <code>PHP</code>
 </td>
-<td width="250" valign="top">
+<td width="270" valign="top">
 <b><a href="https://github.com/sanyakhmd5-arch/Moaz-Al-Jaradi-Design-Portfolio">Moaz-Al-Jaradi-Design-Portfolio</a></b><br/>
 <sub>Design portfolio site, hand-built in HTML.</sub><br/>
 <code>HTML</code>
