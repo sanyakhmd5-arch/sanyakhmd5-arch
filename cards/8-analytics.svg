@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="846" height="196" viewBox="0 0 846 196" font-family="Segoe UI, -apple-system, Roboto, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#22D3EE"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0C1226"/><stop offset="0.55" stop-color="#0A0F1E"/><stop offset="1" stop-color="#0B1224"/>
+</linearGradient>
+<filter id="glow" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="26"/></filter>
+
+</defs>
+<rect x="7" y="7" width="832" height="182" rx="18" fill="none" stroke="url(#g)" stroke-width="4" filter="url(#glow)" opacity="0.45"/>
+<rect x="3" y="3" width="840" height="190" rx="18" fill="url(#bg)" stroke="url(#g)" stroke-width="1.6"/>
+<g transform="translate(28,29)"><g fill="#3B82F6"><rect x="3" y="13" width="4.2" height="8" rx="1.2"/><rect x="9.9" y="8" width="4.2" height="13" rx="1.2"/><rect x="16.8" y="3.5" width="4.2" height="17.5" rx="1.2"/></g></g>
+<text x="60" y="44" font-size="20" font-weight="700" fill="#FFFFFF">GitHub Analytics</text><circle cx="159.66666666666666" cy="108" r="19" fill="#101728" stroke="#1E2740" stroke-width="1.2"/><g transform="translate(148.66666666666666,97)"><g fill="#3B82F6"><rect x="3" y="13" width="4.2" height="8" rx="1.2"/><rect x="9.9" y="8" width="4.2" height="13" rx="1.2"/><rect x="16.8" y="3.5" width="4.2" height="17.5" rx="1.2"/></g></g><text x="159.66666666666666" y="156" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">25</text><text x="159.66666666666666" y="176" text-anchor="middle" font-size="12.5" fill="#8B97B0">Commits</text><circle cx="423.0" cy="108" r="19" fill="#101728" stroke="#1E2740" stroke-width="1.2"/><g transform="translate(412.0,97)"><g fill="#3B82F6"><rect x="3" y="13" width="4.2" height="8" rx="1.2"/><rect x="9.9" y="8" width="4.2" height="13" rx="1.2"/><rect x="16.8" y="3.5" width="4.2" height="17.5" rx="1.2"/></g></g><text x="423.0" y="156" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">0</text><text x="423.0" y="176" text-anchor="middle" font-size="12.5" fill="#8B97B0">Pull Requests</text><circle cx="686.3333333333333" cy="108" r="19" fill="#101728" stroke="#1E2740" stroke-width="1.2"/><g transform="translate(675.3333333333333,97)"><g fill="#3B82F6"><rect x="3" y="13" width="4.2" height="8" rx="1.2"/><rect x="9.9" y="8" width="4.2" height="13" rx="1.2"/><rect x="16.8" y="3.5" width="4.2" height="17.5" rx="1.2"/></g></g><text x="686.3333333333333" y="156" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">3</text><text x="686.3333333333333" y="176" text-anchor="middle" font-size="12.5" fill="#8B97B0">Issues</text>
+</svg>
